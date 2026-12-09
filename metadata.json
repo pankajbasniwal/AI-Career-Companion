@@ -1,0 +1,6 @@
+{
+  "name": "CareerIQ – AI Career Companion",
+  "description": "Discover your potential. Bridge your skill gaps. Become career-ready. AI-powered resume analyzer, career matcher, skill gap roadmap, and mock interviewer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
